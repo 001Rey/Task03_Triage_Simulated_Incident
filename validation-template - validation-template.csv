@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"P1 = 2, P2 = 10, P3 = 12",the data values are complete and properly calculated ,PASS,T01.png
+T02,Missing or empty input,"P1 = 1, P2 = 10, P3 = 12, UNSCORED = 0",there was a missing input in T02 tab,PASS,T02.png
+T03,Constraint violation,"P1 = 1, P2 = 10, P3 = 12, UNSCORED = 1",There was a constraint violation,PASS,T03.png
